@@ -1,0 +1,11 @@
+torch
+torchvision
+timm
+opencv-python
+matplotlib
+grad-cam
+easyocr
+sentence-transformers
+scikit-learn
+streamlit
+numpy
